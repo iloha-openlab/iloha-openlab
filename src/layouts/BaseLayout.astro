@@ -2,7 +2,8 @@
 import "../styles/global.css"
 import logo from "../../public/images/logo.png";
 import { getDictionary } from "../i18n";
-const { title, description, lang } = Astro.props;
+// pagePath: path below the language prefix (e.g. "products/"), set when the page exists in both languages
+const { title, description, lang, pagePath = "" } = Astro.props;
 const t = getDictionary(lang);
 ---
 
@@ -15,10 +16,12 @@ const t = getDictionary(lang);
     <meta name="description" content={description} />
 
     <!-- hreflang -->
-    <link rel="alternate" hreflang="ja" href="https://iloha-openlab.com/ja/" />
-    <link rel="alternate" hreflang="en" href="https://iloha-openlab.com/en/" />
-    <link rel="alternate" hreflang="x-default" href="https://iloha-openlab.com/en/" />
+    <link rel="alternate" hreflang="ja" href={`https://iloha-openlab.com/ja/${pagePath}`} />
+    <link rel="alternate" hreflang="en" href={`https://iloha-openlab.com/en/${pagePath}`} />
+    <link rel="alternate" hreflang="x-default" href={`https://iloha-openlab.com/en/${pagePath}`} />
 
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
     <meta property="og:locale" content={lang === "ja" ? "ja_JP" : "en_US"} />
     <meta property="og:image" content={new URL(logo.src, Astro.site)} />
     <meta name="twitter:card" content="summary_large_image" />
@@ -44,7 +47,7 @@ const t = getDictionary(lang);
           <a href={`/${lang}/activities/`}>{t.nav.activities}</a> |
           <a href={`/${lang}/privacy/`}>{t.nav.privacy}</a> |
           <a href={`/${lang}/logo-policy/`}>{t.nav.logoPolicy}</a> |
-          <a href={lang === 'ja' ? '/en/' : '/ja/'}>{lang === 'ja' ? 'English' : '日本語'}</a>
+          <a href={`/${lang === 'ja' ? 'en' : 'ja'}/${pagePath}`}>{lang === 'ja' ? 'English' : '日本語'}</a>
         </nav>
       </header>
       <main>
