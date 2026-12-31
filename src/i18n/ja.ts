@@ -268,7 +268,8 @@ export default {
                     "高解像度ディスプレイに対応した最新のJavaランタイム",
                     "セットアップマニュアルと全ソースコード（ZIP）"
                 ],
-                freeNote: "OmegaT自体は自由ソフトウェアで、omegat.orgから無料で入手できます。パッケージの価格は、動作確認済みの一式、署名済みインストーラー、プレミアムプラグインに対するもので、当社のOmegaT開発の支えにもなります。",
+                freeNote: "OmegaT自体は自由ソフトウェアで、SourceForgeから無料で入手できます。パッケージの価格は、動作確認済みの一式、署名済みインストーラー、プレミアムプラグインに対するもので、当社のOmegaT開発の支えにもなります。",
+                freeLinkLabel: "OmegaTプロジェクト（SourceForge）",
                 editionsTitle: "エディションを選ぶ",
                 editions: [
                     {

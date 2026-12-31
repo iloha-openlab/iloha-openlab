@@ -8,7 +8,7 @@ storeUrl: "https://store.iloha-openlab.com"
 
 # OmegaT with Premium DeepL Connector
 
-**OmegaT with Premium DeepL Connector** は、フリーソフトウェアの翻訳支援ツール [OmegaT](https://omegat.org/) に、DeepL Neural Machine Translation をプロ仕様で統合するプレミアム版プラグインです。ILOHAオープンラボが [開発・販売しています](https://store.iloha-openlab.com/) 。
+**OmegaT with Premium DeepL Connector** は、フリーソフトウェアの翻訳支援ツール [OmegaT](https://sourceforge.net/projects/omegat/) に、DeepL Neural Machine Translation をプロ仕様で統合するプレミアム版プラグインです。ILOHAオープンラボが [開発・販売しています](https://store.iloha-openlab.com/) 。
 
 > **ご注意：** 本プラグインの利用には、別途 [deepl.com](https://www.deepl.com/pro-api) での DeepL API アカウント登録が必要です。無料プラン（API Free）・有料プラン（API Pro）のどちらでもご利用いただけます。DeepL API キーは本製品には含まれておりません。
 

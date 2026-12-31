@@ -269,7 +269,8 @@ export default {
                     "An up-to-date Java runtime with support for high-resolution displays",
                     "Setup manual and full source code (ZIP)"
                 ],
-                freeNote: "OmegaT itself is free software, and you can download it from omegat.org at no cost. The package price covers the tested bundle, the signed installers and the premium plugin, and helps fund our work on OmegaT.",
+                freeNote: "OmegaT itself is free software, and you can download it from SourceForge at no cost. The package price covers the tested bundle, the signed installers and the premium plugin, and helps fund our work on OmegaT.",
+                freeLinkLabel: "OmegaT project on SourceForge",
                 editionsTitle: "Choose your edition",
                 editions: [
                     {

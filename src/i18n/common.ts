@@ -17,6 +17,6 @@ export const common = {
     },
     supportUrl: "https://support.iloha-openlab.com/",
     deeplApiUrl: "https://www.deepl.com/pro-api",
-    omegatUrl: "https://omegat.org/",
+    omegatUrl: "https://sourceforge.net/projects/omegat/",
     linkedin: "https://www.linkedin.com/company/iloha-openlab/"
 };
