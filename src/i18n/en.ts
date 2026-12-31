@@ -345,6 +345,10 @@ export default {
                 { q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL, and so are your glossary terms if you turn on glossary integration. Glossary terms are stored on DeepL's servers. Check DeepL's terms before working with confidential material." },
                 { q: "Do I need an account for Azure or TexTra?", a: "Only if you want to use those bonus plugins. Each service requires its own account." }
             ],
+            supportFaq: {
+                text: "Looking for help with using OmegaT? Our support site answers common questions on setup, file formats, glossaries, machine translation and troubleshooting.",
+                linkLabel: "Browse the OmegaT FAQ"
+            },
             support: {
                 text: "Have a question before you buy?",
                 siteLabel: "Ask on our support site",

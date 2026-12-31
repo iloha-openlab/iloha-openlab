@@ -144,6 +144,10 @@ const companyName = lang === "ja" ? t.company.nameJa : t.company.nameEn;
         </details>
       ))}
       <p>
+        {p.supportFaq.text}{" "}
+        <a class="text-link" href={common.supportFaqUrl} target="_blank" rel="noopener noreferrer">{p.supportFaq.linkLabel}</a>
+      </p>
+      <p>
         {p.support.text}{" "}
         <a class="text-link" href={common.supportUrl} target="_blank" rel="noopener noreferrer">{p.support.siteLabel}</a>
         {" / "}

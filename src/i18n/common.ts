@@ -16,6 +16,7 @@ export const common = {
         pluginJa: "https://store.iloha-openlab.com/checkout/buy/801f410e-dfde-4a9b-98c4-b70de2a8f1f6"
     },
     supportUrl: "https://support.iloha-openlab.com/",
+    supportFaqUrl: "https://support.iloha-openlab.com/c/community-support-floss/faq/8",
     deeplApiUrl: "https://www.deepl.com/pro-api",
     omegatUrl: "https://sourceforge.net/projects/omegat/",
     linkedin: "https://www.linkedin.com/company/iloha-openlab/"
