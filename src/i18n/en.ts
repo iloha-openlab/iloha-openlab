@@ -300,7 +300,7 @@ export default {
             },
             plugin: {
                 title: "Premium DeepL Plugin for OmegaT",
-                intro: "Keep your OmegaT, your projects and your settings. Premium DeepL Connector adds DeepL API v2 suggestions to the Machine Translation pane, with the controls professional work needs.",
+                intro: "Keep your OmegaT, your projects and your settings. Premium DeepL Connector adds DeepL API v2 suggestions to the Machine Translation pane, with the controls professional work needs. The DeepL plugin bundled with OmegaT 6.0.1 and earlier no longer works with the current DeepL API.",
                 features: [
                     { title: "Formality control", description: "Ask DeepL for more formal or less formal output in the languages that support it." },
                     { title: "Glossary integration", description: "Terms from your OmegaT project glossaries are registered with DeepL and applied to its translations." },
@@ -340,7 +340,7 @@ export default {
             faq: [
                 { q: "Should I buy the package or the plugin?", a: "Choose the package if you don't have OmegaT yet, or want a new signed installation with everything included. Choose the plugin if you already have OmegaT 6.1.0 or later, or if you use Linux." },
                 { q: "Can OmegaT translate a whole document automatically?", a: "OmegaT is made for people who translate, not for one-click conversion. DeepL suggests a draft for each sentence, and you decide what goes into the final text." },
-                { q: "OmegaT already comes with a DeepL connector. Why buy this one?", a: "OmegaT bundles basic connectors for several machine translation services, including DeepL. The premium plugin is for translators and teams who want formality control, glossary integration and proxy authentication." },
+                { q: "Doesn't OmegaT already include a DeepL plugin?", a: "OmegaT versions up to 6.0.1 came with one, but it does not work with the current DeepL API. Premium DeepL Connector works with the current API and adds formality control, glossary integration and proxy authentication. It requires OmegaT 6.1.0 or later, so if you use 6.0.1 or earlier, update OmegaT first or choose the package." },
                 { q: "Is my DeepL Translator subscription enough?", a: "The plugin needs a key for the DeepL API, which DeepL offers as a separate plan. Check your DeepL account to see whether you have API access." },
                 { q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL, and so are your glossary terms if you turn on glossary integration. Glossary terms are stored on DeepL's servers. Check DeepL's terms before working with confidential material." },
                 { q: "Do I need an account for Azure or TexTra?", a: "Only if you want to use those bonus plugins. Each service requires its own account." }
