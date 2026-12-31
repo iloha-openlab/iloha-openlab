@@ -1,0 +1,10 @@
+# Shared by the "Check Links" workflow and local lychee runs.
+# Only list URLs that work in a browser but reject automated checks.
+exclude = [
+  # Checkout needs a session cookie: without one it redirects to /checkout and returns 404.
+  # Each request also creates a cart in the store.
+  '^https://store\.iloha-openlab\.com/checkout/buy/',
+  # These sites block automated requests (999 / 403).
+  '^https://www\.linkedin\.com/',
+  '^https://www\.researchgate\.net/',
+]
