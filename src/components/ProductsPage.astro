@@ -64,6 +64,7 @@ const companyName = lang === "ja" ? t.company.nameJa : t.company.nameEn;
       </div>
 
       <h3>{p.package.editionsTitle}</h3>
+      <p>{p.package.systemNote}</p>
       <div class="grid two">
         {p.package.editions.map((edition, index) => (
           <div class:list={["card", "offer", { featured: index === 0 }]}>

@@ -52,12 +52,12 @@ Use `PreferMore` or `PreferLess` rather than `More` or `Less` if you are unsure 
 
 ### 3. OmegaT Glossary Integration
 
-When enabled, the plugin sends terms from OmegaT's active glossary files to DeepL as translation hints, encouraging the engine to use your preferred terminology. As shown in the screenshot above, simply check **"Use OmegaT local glossaries with DeepL translation"** in the configuration dialog.
+When enabled, the plugin looks up the terms that occur in each segment in OmegaT's active glossaries and sends the matching entries to DeepL together with the text, so your preferred terminology is used. You do not need to create or maintain a separate glossary in DeepL. As shown in the screenshot above, simply check **"Use OmegaT local glossaries with DeepL translation"** in the configuration dialog.
 
 - Supported formats: `.txt` (tab-separated) and `.tbx`
 - Both read-only reference glossaries and writable project glossaries are included
 
-> **Note:** Glossary terms are transmitted to and stored on DeepL's servers. If you work with confidential terminology, review and remove glossaries periodically from your [DeepL account management page](https://www.deepl.com/account).
+> **Note:** Only the glossary entries for terms found in the segment are sent to DeepL, not your whole glossary. If you work with confidential terminology, check DeepL's terms before you turn this option on.
 
 ### 4. Proxy Authentication Support
 
@@ -98,9 +98,9 @@ For current pricing and to purchase, please visit our [online store](https://sto
 
 | Edition | Description |
 |---------|-------------|
-| Early Access | Beta access plus final release. Limited to the first 100 customers. |
-| Professional | Final release with ongoing updates. |
-| Plugin Only | The DeepL plugin for existing OmegaT 6.1.0+ installations. |
+| Early Access Edition (Windows / Mac) | OmegaT 6.2.0 Beta, plus the final release. Limited to the first 100 customers. |
+| Professional Edition (Windows / Mac) | OmegaT 6.1.2 RC, with a free upgrade to the final 6.1.2 release. Recommended for production work. |
+| Plugin Only — Early Access Edition | The DeepL plugin for existing OmegaT 6.1.0+ installations, beta and final release. Limited to the first 100 customers. |
 
 ---
 

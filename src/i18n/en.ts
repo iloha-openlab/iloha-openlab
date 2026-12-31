@@ -223,11 +223,11 @@ export default {
         visitStore: "Visit our Online Store",
         omegat: {
             metaTitle: "OmegaT Package & Premium DeepL Plugin",
-            metaDescription: "Translate with OmegaT and DeepL: a ready-to-install OmegaT package for Windows and Mac, or the Premium DeepL plugin for the OmegaT you already use.",
+            metaDescription: "Translate with OmegaT and DeepL: a ready-to-install OmegaT package for Windows 11 and Apple Silicon Mac, or the Premium DeepL plugin for the OmegaT you already use.",
             hero: {
                 title: "Professional translation with OmegaT and DeepL",
                 lead: "OmegaT is an open-source translation tool that remembers everything you translate. Get it as a ready-to-install package with DeepL integration, or add our plugin to the OmegaT you already use.",
-                trust: "From the company of Hiroshi Miura, OmegaT project lead.",
+                trust: "From the company of Hiroshi Miura, OmegaT project lead. These products are distributed independently by ILOHA OpenLab and are not official releases of the OmegaT project.",
                 paths: [
                     {
                         target: "package",
@@ -248,7 +248,7 @@ export default {
                 ]
             },
             package: {
-                title: "OmegaT Package for Windows and Mac",
+                title: "OmegaT Package for Windows and Apple Silicon Mac",
                 intro: "OmegaT is a computer-assisted translation (CAT) tool. You stay in control of the translation, and OmegaT takes care of the repetitive work around it.",
                 benefits: [
                     { title: "Never translate the same sentence twice", description: "Your translations are saved in a translation memory. When a similar sentence comes up, OmegaT shows how you translated it before." },
@@ -269,9 +269,10 @@ export default {
                     "An up-to-date Java runtime with support for high-resolution displays",
                     "Setup manual and full source code (ZIP)"
                 ],
-                freeNote: "OmegaT itself is free software, and you can download it from SourceForge at no cost. The package price covers the tested bundle, the signed installers and the premium plugin, and helps fund our work on OmegaT.",
+                freeNote: "OmegaT is free software licensed under the GNU General Public License version 3 (GPLv3). The package includes the full source code, and you can also download OmegaT itself from SourceForge at no cost. The package price covers the tested bundle, the signed installers and the premium plugin, and helps fund our work on OmegaT.",
                 freeLinkLabel: "OmegaT project on SourceForge",
                 editionsTitle: "Choose your edition",
+                systemNote: "Requires Windows 11 or a Mac with Apple Silicon (M1 or later). The package does not run on Intel Macs.",
                 editions: [
                     {
                         name: "Professional Edition",
@@ -296,14 +297,14 @@ export default {
                         ]
                     }
                 ],
-                purchaseNote: "One-time purchase, not a subscription. Mac packages require Apple Silicon (M1 or later)."
+                purchaseNote: "One-time purchase, not a subscription."
             },
             plugin: {
                 title: "Premium DeepL Plugin for OmegaT",
                 intro: "Keep your OmegaT, your projects and your settings. Premium DeepL Connector adds DeepL API v2 suggestions to the Machine Translation pane, with the controls professional work needs. The DeepL plugin bundled with OmegaT 6.0.1 and earlier no longer works with the current DeepL API.",
                 features: [
                     { title: "Formality control", description: "Ask DeepL for more formal or less formal output in the languages that support it." },
-                    { title: "Glossary integration", description: "Terms from your OmegaT project glossaries are registered with DeepL and applied to its translations." },
+                    { title: "Glossary integration", description: "Terms from your OmegaT project glossaries that occur in a sentence are sent to DeepL with it, so your preferred translations are used. There is no separate glossary to maintain in DeepL." },
                     { title: "Proxy authentication", description: "Works behind a corporate proxy, using the proxy login set in OmegaT." },
                     { title: "Control over API usage", description: "Fetch suggestions automatically, or only when you press Ctrl+Shift+M." }
                 ],
@@ -322,7 +323,7 @@ export default {
                     "Restart OmegaT, then enable DeepL Translate under Machine Translation and enter your API key."
                 ],
                 offer: {
-                    name: "Plugin Only — Early Access",
+                    name: "Plugin Only — Early Access Edition",
                     price: "€10",
                     description: "Beta and final release, setup manual, and bonus Azure and TexTra plugins. One-time purchase, limited to the first 100 customers.",
                     label: "Buy the plugin",
@@ -342,7 +343,7 @@ export default {
                 { q: "Can OmegaT translate a whole document automatically?", a: "OmegaT is made for people who translate, not for one-click conversion. DeepL suggests a draft for each sentence, and you decide what goes into the final text." },
                 { q: "Doesn't OmegaT already include a DeepL plugin?", a: "OmegaT versions up to 6.0.1 came with one, but it does not work with the current DeepL API. Premium DeepL Connector works with the current API and adds formality control, glossary integration and proxy authentication. It requires OmegaT 6.1.0 or later, so if you use 6.0.1 or earlier, update OmegaT first or choose the package." },
                 { q: "Is my DeepL Translator subscription enough?", a: "The plugin needs a key for the DeepL API, which DeepL offers as a separate plan. Check your DeepL account to see whether you have API access." },
-                { q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL, and so are your glossary terms if you turn on glossary integration. Glossary terms are stored on DeepL's servers. Check DeepL's terms before working with confidential material." },
+                { q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL. If you turn on glossary integration, the glossary entries for terms found in each sentence are sent with it, not your whole glossary. Check DeepL's terms before working with confidential material." },
                 { q: "Do I need an account for Azure or TexTra?", a: "Only if you want to use those bonus plugins. Each service requires its own account." }
             ],
             supportFaq: {
@@ -360,7 +361,7 @@ export default {
             {
                 id: "omegat",
                 name: "OmegaT Related Products",
-                description: "Ready-to-install OmegaT packages for Windows and Mac, and a premium DeepL plugin for existing OmegaT users.",
+                description: "Ready-to-install OmegaT packages for Windows 11 and Apple Silicon Mac, and a premium DeepL plugin for existing OmegaT users.",
                 items: []
             },
             {

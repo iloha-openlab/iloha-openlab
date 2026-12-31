@@ -222,11 +222,11 @@ export default {
         visitStore: "オンラインストアはこちら",
         omegat: {
             metaTitle: "OmegaTパッケージ・プレミアムDeepLプラグイン",
-            metaDescription: "OmegaTとDeepLで翻訳を効率化。Windows・Mac用のすぐに使えるOmegaTパッケージと、お使いのOmegaTに追加できるプレミアムDeepLプラグインをご紹介します。",
+            metaDescription: "OmegaTとDeepLで翻訳を効率化。Windows 11とAppleシリコン搭載Mac用のすぐに使えるOmegaTパッケージと、お使いのOmegaTに追加できるプレミアムDeepLプラグインをご紹介します。",
             hero: {
                 title: "OmegaTとDeepLで、プロの翻訳環境を",
                 lead: "OmegaTは、訳した文をすべて記憶して再利用できる、オープンソースの翻訳支援ツールです。DeepL連携を組み込んだパッケージですぐに始めることも、お使いのOmegaTにプラグインを追加することもできます。",
-                trust: "OmegaTプロジェクトのリード、三浦広志が代表を務める会社の製品です。",
+                trust: "OmegaTプロジェクトのリード、三浦広志が代表を務める会社の製品です。ILOHAオープンラボが独自に配布するもので、OmegaTプロジェクトの公式配布物ではありません。",
                 paths: [
                     {
                         target: "package",
@@ -247,7 +247,7 @@ export default {
                 ]
             },
             package: {
-                title: "OmegaTパッケージ（Windows・Mac）",
+                title: "OmegaTパッケージ（Windows・Appleシリコン搭載Mac）",
                 intro: "OmegaTは、人が行う翻訳を助ける「翻訳支援（CAT）ツール」です。訳文を決めるのはあなた。繰り返しの多い作業はOmegaTが引き受けます。",
                 benefits: [
                     { title: "同じ文を二度訳さない", description: "訳した文は翻訳メモリに保存されます。似た文が出てくると、以前の訳を表示します。" },
@@ -268,9 +268,10 @@ export default {
                     "高解像度ディスプレイに対応した最新のJavaランタイム",
                     "セットアップマニュアルと全ソースコード（ZIP）"
                 ],
-                freeNote: "OmegaT自体は自由ソフトウェアで、SourceForgeから無料で入手できます。パッケージの価格は、動作確認済みの一式、署名済みインストーラー、プレミアムプラグインに対するもので、当社のOmegaT開発の支えにもなります。",
+                freeNote: "OmegaTは、GNU General Public License version 3（GPLv3）で公開されている自由ソフトウェアです。パッケージには全ソースコードが含まれます。OmegaT自体はSourceForgeから無料で入手することもできます。パッケージの価格は、動作確認済みの一式、署名済みインストーラー、プレミアムプラグインに対するもので、当社のOmegaT開発の支えにもなります。",
                 freeLinkLabel: "OmegaTプロジェクト（SourceForge）",
                 editionsTitle: "エディションを選ぶ",
+                systemNote: "Windows 11、またはAppleシリコン（M1以降）搭載のMacが必要です。Intel搭載Macでは動作しません。",
                 editions: [
                     {
                         name: "プロフェッショナル版",
@@ -295,14 +296,14 @@ export default {
                         ]
                     }
                 ],
-                purchaseNote: "買い切りです。定期購読ではありません。Mac版にはAppleシリコン（M1以降）が必要です。ストアのパッケージ商品ページは英語表記です。"
+                purchaseNote: "買い切りです。定期購読ではありません。ストアのパッケージ商品ページは英語表記です。"
             },
             plugin: {
                 title: "OmegaT用プレミアムDeepLプラグイン",
                 intro: "お使いのOmegaT、プロジェクト、設定はそのまま。Premium DeepL Connectorは、DeepL API v2の訳文候補を機械翻訳ペインに表示し、実務に必要な設定を加えます。OmegaT 6.0.1までに同梱されていたDeepLプラグインは、現在のDeepL APIでは動作しません。",
                 features: [
                     { title: "文体の丁寧さを指定", description: "対応言語では、丁寧な文体やくだけた文体をDeepLに指定できます。" },
-                    { title: "用語集連携", description: "OmegaTプロジェクトの用語集をDeepLに登録し、訳文に反映します。" },
+                    { title: "用語集連携", description: "翻訳する文に含まれる用語だけを用語集から選んでDeepLに送り、指定の訳語を反映します。DeepL側での用語集の管理は不要です。" },
                     { title: "プロキシ認証", description: "OmegaTに設定したプロキシログインを使い、社内ネットワークからも利用できます。" },
                     { title: "API使用量を調整", description: "訳文候補は自動で取得するか、Ctrl+Shift+Mを押したときだけ取得するかを選べます。" }
                 ],
@@ -321,7 +322,7 @@ export default {
                     "OmegaTを再起動し、「機械翻訳」でDeepL Translateを有効にしてAPIキーを入力します。"
                 ],
                 offer: {
-                    name: "プラグインのみ（早期アクセス版）",
+                    name: "プラグイン単体版（早期アクセス版）",
                     price: "10ユーロ",
                     description: "ベータ版と正式版、セットアップマニュアル、特典のAzure・TexTraプラグイン。買い切り、先着100名様限定。",
                     label: "プラグインを購入",
@@ -341,7 +342,7 @@ export default {
                 { q: "文書全体を自動で翻訳できますか？", a: "OmegaTは翻訳する人のためのツールで、ワンクリックで文書を変換するものではありません。DeepLが文ごとに下書きを示し、最終的な訳文はご自身で決めます。" },
                 { q: "OmegaTにはDeepLプラグインが同梱されていませんか？", a: "OmegaT 6.0.1までは同梱されていましたが、そのプラグインは現在のDeepL APIでは動作しません。Premium DeepL Connectorは現在のAPIに対応し、文体の丁寧さの指定、用語集連携、プロキシ認証も利用できます。動作にはOmegaT 6.1.0以降が必要です。6.0.1以前をお使いの方は、OmegaTを更新するか、パッケージをお選びください。" },
                 { q: "DeepL翻訳の有料プランを契約していれば使えますか？", a: "本プラグインにはDeepL APIのキーが必要です。APIは別のプランとして提供されているため、APIを利用できるかどうかをDeepLのアカウントでご確認ください。" },
-                { q: "翻訳する文章はDeepLに送信されますか？", a: "はい。訳文候補を取得する文はDeepLに送信されます。用語集連携を有効にすると用語集の内容も送信され、DeepLのサーバーに保存されます。機密情報を扱う場合は、事前にDeepLの利用規約をご確認ください。" },
+                { q: "翻訳する文章はDeepLに送信されますか？", a: "はい。訳文候補を取得する文はDeepLに送信されます。用語集連携を有効にすると、その文に含まれる用語の項目も一緒に送信されます。用語集全体は送信されません。機密情報を扱う場合は、事前にDeepLの利用規約をご確認ください。" },
                 { q: "AzureやTexTraのアカウントも必要ですか？", a: "特典プラグインを使う場合にのみ必要です。サービスごとにアカウントをご用意ください。" }
             ],
             supportFaq: {
@@ -359,7 +360,7 @@ export default {
             {
                 id: "omegat",
                 name: "OmegaT関連プロダクト",
-                description: "Windows・Mac用のすぐに使えるOmegaTパッケージと、OmegaTをお使いの方向けのプレミアムDeepLプラグインを提供します。",
+                description: "Windows 11とAppleシリコン搭載Mac用のすぐに使えるOmegaTパッケージと、OmegaTをお使いの方向けのプレミアムDeepLプラグインを提供します。",
                 items: []
             },
             {
