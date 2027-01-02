@@ -1,0 +1,38 @@
+---
+import "../../styles/products.css";
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import { getDictionary } from "../../i18n";
+
+interface Props {
+  lang: "en" | "ja";
+  page: "overview" | "package" | "plugin" | "services";
+}
+
+const { lang, page } = Astro.props;
+const t = getDictionary(lang);
+const p = t.products.omegat;
+const companyName = lang === "ja" ? t.company.nameJa : t.company.nameEn;
+const paths = {
+  overview: "products/",
+  package: "products/omegat-package/",
+  plugin: "products/deepl-plugin/",
+  services: "products/services/",
+};
+const pages = ["overview", "package", "plugin", "services"] as const;
+---
+
+<BaseLayout
+  lang={lang}
+  title={`${p.pages[page].metaTitle} | ${companyName}`}
+  description={p.pages[page].metaDescription}
+  pagePath={paths[page]}
+>
+  <div class="products-page">
+    <nav class="subnav" aria-label={p.pagesNavLabel}>
+      {pages.map((id) => (
+        <a href={`/${lang}/${paths[id]}`} aria-current={id === page ? "page" : undefined}>{p.pages[id].nav}</a>
+      ))}
+    </nav>
+    <slot />
+  </div>
+</BaseLayout>

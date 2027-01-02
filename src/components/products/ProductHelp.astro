@@ -1,0 +1,40 @@
+---
+import { getDictionary } from "../../i18n";
+import { common } from "../../i18n/common";
+
+interface Props {
+  lang: "en" | "ja";
+  page: "overview" | "package" | "plugin";
+}
+
+const { lang, page } = Astro.props;
+const t = getDictionary(lang);
+const p = t.products.omegat;
+const faq = p.faq.filter((item) => item.pages.includes(page));
+---
+
+    <section class="card" id="deepl-api">
+      <h2>{p.apiNotice.title}</h2>
+      <p>{p.apiNotice.text}</p>
+      <p><a class="text-link" href={common.deeplApiUrl} target="_blank" rel="noopener noreferrer">{p.apiNotice.linkLabel}</a></p>
+    </section>
+
+    <section id="faq">
+      <h2>{p.faqTitle}</h2>
+      {faq.map((item) => (
+        <details>
+          <summary>{item.q}</summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+      <p>
+        {p.supportFaq.text}{" "}
+        <a class="text-link" href={common.supportFaqUrl} target="_blank" rel="noopener noreferrer">{p.supportFaq.linkLabel}</a>
+      </p>
+      <p>
+        {p.support.text}{" "}
+        <a class="text-link" href={common.supportUrl} target="_blank" rel="noopener noreferrer">{p.support.siteLabel}</a>
+        {" / "}
+        <a class="text-link" href={`mailto:${common.contact}`}>{p.support.mailLabel}</a>
+      </p>
+    </section>

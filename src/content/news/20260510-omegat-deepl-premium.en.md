@@ -52,12 +52,12 @@ Use `PreferMore` or `PreferLess` rather than `More` or `Less` if you are unsure 
 
 ### 3. OmegaT Glossary Integration
 
-When enabled, the plugin looks up the terms that occur in each segment in OmegaT's active glossaries and sends the matching entries to DeepL together with the text, so your preferred terminology is used. You do not need to create or maintain a separate glossary in DeepL. As shown in the screenshot above, simply check **"Use OmegaT local glossaries with DeepL translation"** in the configuration dialog.
+When enabled, the plugin creates a DeepL glossary from the local glossary entries loaded in OmegaT and requests translations with it, so your preferred terminology is used. As shown in the screenshot above, simply check **"Use OmegaT local glossaries with DeepL translation"** in the configuration dialog.
 
 - Supported formats: `.txt` (tab-separated) and `.tbx`
 - Both read-only reference glossaries and writable project glossaries are included
 
-> **Note:** Only the glossary entries for terms found in the segment are sent to DeepL, not your whole glossary. If you work with confidential terminology, check DeepL's terms before you turn this option on.
+> **Note:** All source and target terms loaded in OmegaT are sent to DeepL, not only those in the current segment. If you work with confidential terminology, check DeepL's terms before you turn this option on, and leave it off if the terms must not be shared.
 
 ### 4. Proxy Authentication Support
 

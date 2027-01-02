@@ -40,7 +40,7 @@ ILOHA OpenLab offers OmegaT as a ready-to-install package for Mac and Windows. O
 
 Both editions are available for Mac and Windows, and both are one-time purchases.
 
-[Compare the editions and buy](/en/products/#package)
+[Compare the editions and buy](/en/products/omegat-package/#editions)
 
 ## Updating
 
@@ -48,7 +48,7 @@ Plugin updates are delivered as a new package, so OmegaT and the premium plugins
 
 ## Already using OmegaT?
 
-If you have OmegaT 6.1.0 or later, you can add just the [Premium DeepL Plugin](/en/products/#plugin) for €10. It also works on Linux.
+If you have OmegaT 6.1.0 or later, you can add just the [Premium DeepL Plugin](/en/products/deepl-plugin/) for €10. It also works on Linux.
 
 ## License and distribution
 

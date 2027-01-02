@@ -222,8 +222,29 @@ export default {
         title: "Products & Services",
         visitStore: "Visit our Online Store",
         omegat: {
-            metaTitle: "OmegaT Package & Premium DeepL Plugin",
-            metaDescription: "Translate with OmegaT and DeepL: a ready-to-install OmegaT package for Windows 11 and Apple Silicon Mac, or the Premium DeepL plugin for the OmegaT you already use.",
+            pages: {
+                overview: {
+                    nav: "Overview",
+                    metaTitle: "Products & Services: OmegaT Package and DeepL Plugin",
+                    metaDescription: "Compare the ready-to-install OmegaT package with the Premium DeepL plugin for existing OmegaT users, and see our consulting and training services."
+                },
+                package: {
+                    nav: "OmegaT Package",
+                    metaTitle: "OmegaT Package for Windows and Apple Silicon Mac",
+                    metaDescription: "OmegaT with DeepL integration in one installation: a signed installer for Windows 11 and a notarized app for Apple Silicon Mac. From €15, one-time purchase."
+                },
+                plugin: {
+                    nav: "DeepL Plugin",
+                    metaTitle: "Premium DeepL Plugin for OmegaT",
+                    metaDescription: "Use the current DeepL API in OmegaT 6.1.0 or later, with formality control, glossary integration and proxy authentication. €10 for Windows, macOS and Linux."
+                },
+                services: {
+                    nav: "Services",
+                    metaTitle: "OSS Consulting and GIS Training Services",
+                    metaDescription: "Consulting, implementation support and custom development for open-source translation and geospatial tools, plus OpenStreetMap and GIS training."
+                }
+            },
+            pagesNavLabel: "Products and services",
             hero: {
                 title: "Professional translation with OmegaT and DeepL",
                 lead: "OmegaT is an open-source translation tool that remembers everything you translate. Get it as a ready-to-install package with DeepL integration, or add our plugin to the OmegaT you already use.",
@@ -231,6 +252,7 @@ export default {
                 paths: [
                     {
                         target: "package",
+                        slug: "omegat-package",
                         question: "New to OmegaT?",
                         product: "OmegaT Package",
                         description: "OmegaT and the plugins in one installer for Windows 11 or Apple Silicon Mac.",
@@ -239,6 +261,7 @@ export default {
                     },
                     {
                         target: "plugin",
+                        slug: "deepl-plugin",
                         question: "Already using OmegaT?",
                         product: "Premium DeepL Plugin",
                         description: "Formality control, glossary integration and proxy authentication for your current setup.",
@@ -249,7 +272,7 @@ export default {
             },
             package: {
                 title: "OmegaT Package for Windows and Apple Silicon Mac",
-                intro: "OmegaT is a computer-assisted translation (CAT) tool. You stay in control of the translation, and OmegaT takes care of the repetitive work around it.",
+                intro: "OmegaT is a computer-assisted translation (CAT) tool. You stay in control of the translation, and OmegaT takes care of the repetitive work around it. This package installs OmegaT, the Premium DeepL plugin and everything they need in one go.",
                 benefits: [
                     { title: "Never translate the same sentence twice", description: "Your translations are saved in a translation memory. When a similar sentence comes up, OmegaT shows how you translated it before." },
                     { title: "Keep terminology consistent", description: "Terms from your glossary appear next to the sentence you are working on." },
@@ -271,6 +294,8 @@ export default {
                 ],
                 freeNote: "OmegaT is free software licensed under the GNU General Public License version 3 (GPLv3). The package includes the full source code, and you can also download OmegaT itself from SourceForge at no cost. The package price covers the tested bundle, the signed installers and the premium plugin, and helps fund our work on OmegaT.",
                 freeLinkLabel: "OmegaT project on SourceForge",
+                detailsLabel: "Read how to install and update the package",
+                detailsUrl: "/en/news/20270101-omegat-packages/",
                 editionsTitle: "Choose your edition",
                 systemNote: "Requires Windows 11 or a Mac with Apple Silicon (M1 or later). The package does not run on Intel Macs.",
                 editions: [
@@ -304,7 +329,7 @@ export default {
                 intro: "Keep your OmegaT, your projects and your settings. Premium DeepL Connector adds DeepL API v2 suggestions to the Machine Translation pane, with the controls professional work needs. The DeepL plugin bundled with OmegaT 6.0.1 and earlier no longer works with the current DeepL API.",
                 features: [
                     { title: "Formality control", description: "Ask DeepL for more formal or less formal output in the languages that support it." },
-                    { title: "Glossary integration", description: "Terms from your OmegaT project glossaries that occur in a sentence are sent to DeepL with it, so your preferred translations are used. There is no separate glossary to maintain in DeepL." },
+                    { title: "Glossary integration", description: "Use your OmegaT glossaries with DeepL. The plugin creates a DeepL glossary from the local glossary entries loaded in OmegaT and requests translations with it. All loaded source and target terms are sent to DeepL, not only those in the current sentence. See the FAQ before using confidential terminology." },
                     { title: "Proxy authentication", description: "Works behind a corporate proxy, using the proxy login set in OmegaT." },
                     { title: "Control over API usage", description: "Fetch suggestions automatically, or only when you press Ctrl+Shift+M." }
                 ],
@@ -339,12 +364,12 @@ export default {
             },
             faqTitle: "Frequently asked questions",
             faq: [
-                { q: "Should I buy the package or the plugin?", a: "Choose the package if you don't have OmegaT yet, or want a new signed installation with everything included. Choose the plugin if you already have OmegaT 6.1.0 or later, or if you use Linux." },
-                { q: "Can OmegaT translate a whole document automatically?", a: "OmegaT is made for people who translate, not for one-click conversion. DeepL suggests a draft for each sentence, and you decide what goes into the final text." },
-                { q: "Doesn't OmegaT already include a DeepL plugin?", a: "OmegaT versions up to 6.0.1 came with one, but it does not work with the current DeepL API. Premium DeepL Connector works with the current API and adds formality control, glossary integration and proxy authentication. It requires OmegaT 6.1.0 or later, so if you use 6.0.1 or earlier, update OmegaT first or choose the package." },
-                { q: "Is my DeepL Translator subscription enough?", a: "The plugin needs a key for the DeepL API, which DeepL offers as a separate plan. Check your DeepL account to see whether you have API access." },
-                { q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL. If you turn on glossary integration, the glossary entries for terms found in each sentence are sent with it, not your whole glossary. Check DeepL's terms before working with confidential material." },
-                { q: "Do I need an account for Azure or TexTra?", a: "Only if you want to use those bonus plugins. Each service requires its own account." }
+                { pages: ["overview", "package", "plugin"], q: "Should I buy the package or the plugin?", a: "Choose the package if you don't have OmegaT yet, or want a new signed installation with everything included. Choose the plugin if you already have OmegaT 6.1.0 or later, or if you use Linux." },
+                { pages: ["package"], q: "Can OmegaT translate a whole document automatically?", a: "OmegaT is made for people who translate, not for one-click conversion. DeepL suggests a draft for each sentence, and you decide what goes into the final text." },
+                { pages: ["plugin"], q: "Doesn't OmegaT already include a DeepL plugin?", a: "OmegaT versions up to 6.0.1 came with one, but it does not work with the current DeepL API. Premium DeepL Connector works with the current API and adds formality control, glossary integration and proxy authentication. It requires OmegaT 6.1.0 or later, so if you use 6.0.1 or earlier, update OmegaT first or choose the package." },
+                { pages: ["package", "plugin"], q: "Is my DeepL Translator subscription enough?", a: "The plugin needs a key for the DeepL API, which DeepL offers as a separate plan. Check your DeepL account to see whether you have API access." },
+                { pages: ["package", "plugin"], q: "Is my text sent to DeepL?", a: "Yes. The sentences you request suggestions for are sent to DeepL. If you turn on glossary integration, all source and target terms in the glossaries loaded in OmegaT are also sent, and a DeepL glossary is created from them. If your text or terminology is confidential, check DeepL's terms first, and leave glossary integration off if the terms must not be shared." },
+                { pages: ["package", "plugin"], q: "Do I need an account for Azure or TexTra?", a: "Only if you want to use those bonus plugins. Each service requires its own account." }
             ],
             supportFaq: {
                 text: "Looking for help with using OmegaT? Our support site answers common questions on setup, file formats, glossaries, machine translation and troubleshooting.",
@@ -355,7 +380,11 @@ export default {
                 siteLabel: "Ask on our support site",
                 mailLabel: "Email us"
             },
-            servicesTitle: "Other services"
+            servicesTitle: "Services",
+            servicesPageTitle: "Consulting and training services",
+            servicesLead: "We help organizations adopt and extend open-source software for translation and geospatial work, and teach the skills to use it.",
+            servicesAction: "See the service",
+            servicesContact: "Tell us what you need, and we will reply with a proposal.",
         },
         categories: [
             {

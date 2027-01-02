@@ -1,0 +1,50 @@
+---
+import ProductsLayout from "./ProductsLayout.astro";
+import ProductHelp from "./ProductHelp.astro";
+import { getDictionary } from "../../i18n";
+
+interface Props {
+  lang: "en" | "ja";
+}
+
+const { lang } = Astro.props;
+const t = getDictionary(lang);
+const p = t.products.omegat;
+const services = t.products.categories.filter((category) => category.id !== "omegat");
+---
+
+<ProductsLayout lang={lang} page="overview">
+    <div id="omegat">
+      <h1>{p.hero.title}</h1>
+      <p class="lead">{p.hero.lead}</p>
+      <div class="grid two">
+        {p.hero.paths.map((path) => (
+          <a class="card path" id={path.target} href={`/${lang}/products/${path.slug}/`}>
+            <span class="question">{path.question}</span>
+            <strong class="path-product">{path.product}</strong>
+            <span>{path.description}</span>
+            <span class="path-footer">
+              <span>{path.price}</span>
+              <span class="path-action">{path.action} →</span>
+            </span>
+          </a>
+        ))}
+      </div>
+      <p class="note">{p.hero.trust}</p>
+    </div>
+
+    <ProductHelp lang={lang} page="overview" />
+
+    <section>
+      <h2>{p.servicesTitle}</h2>
+      <div class="grid two">
+        {services.map((category) => (
+          <a class="card path" id={category.id} href={`/${lang}/products/services/#${category.id}`}>
+            <strong class="path-product">{category.name}</strong>
+            <span>{category.description}</span>
+            <span class="path-footer"><span class="path-action">{p.servicesAction} →</span></span>
+          </a>
+        ))}
+      </div>
+    </section>
+</ProductsLayout>

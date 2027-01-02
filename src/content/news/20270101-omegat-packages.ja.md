@@ -40,7 +40,7 @@ ILOHAオープンラボは、すぐに使えるOmegaTのパッケージをMac用
 
 どちらのエディションにもMac用とWindows用があり、いずれも買い切りです。
 
-[エディションを比較して購入する](/ja/products/#package)
+[エディションを比較して購入する](/ja/products/omegat-package/#editions)
 
 ## 更新方法
 
@@ -48,7 +48,7 @@ ILOHAオープンラボは、すぐに使えるOmegaTのパッケージをMac用
 
 ## すでにOmegaTをお使いの方へ
 
-OmegaT 6.1.0以降をお使いなら、[プレミアムDeepLプラグイン](/ja/products/#plugin)だけを10ユーロで追加できます。Linuxでも利用できます。
+OmegaT 6.1.0以降をお使いなら、[プレミアムDeepLプラグイン](/ja/products/deepl-plugin/)だけを10ユーロで追加できます。Linuxでも利用できます。
 
 ## ライセンスと配布について
 

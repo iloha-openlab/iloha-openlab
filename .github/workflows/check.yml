@@ -36,5 +36,6 @@ jobs:
       - name: Link Checker
         uses: lycheeverse/lychee-action@v2
         with:
-          args: --cache --verbose --no-progress --root-dir ./dist --remap '\"^/([^.]*)$\" \"$1/index.html\"' './dist/**/*.html'
+          # Resolve our own domain to the build output, so pages that are not deployed yet can be checked
+          args: --cache --verbose --no-progress --root-dir ./dist --remap '\"^/([^.]*)$\" \"$1/index.html\"' --remap 'https://iloha-openlab\.com/ file://${{ github.workspace }}/dist/' './dist/**/*.html'
           fail: true

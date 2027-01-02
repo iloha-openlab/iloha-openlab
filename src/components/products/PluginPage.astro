@@ -1,0 +1,59 @@
+---
+import ProductsLayout from "./ProductsLayout.astro";
+import ProductHelp from "./ProductHelp.astro";
+import { getDictionary } from "../../i18n";
+
+interface Props {
+  lang: "en" | "ja";
+}
+
+const { lang } = Astro.props;
+const t = getDictionary(lang);
+const p = t.products.omegat;
+const [packagePath] = p.hero.paths;
+---
+
+<ProductsLayout lang={lang} page="plugin">
+      <h1>{p.plugin.title}</h1>
+      <p class="lead">{p.plugin.intro}</p>
+      <div class="card offer featured plugin-offer">
+        <div>
+          <h2>{p.plugin.offer.name}</h2>
+          <p>{p.plugin.offer.description}</p>
+        </div>
+        <div class="plugin-buy">
+          <p class="price">{p.plugin.offer.price}</p>
+          <a class="button" href={p.plugin.offer.url} target="_blank" rel="noopener noreferrer">{p.plugin.offer.label}</a>
+        </div>
+      </div>
+      <p>
+        {packagePath.question}{lang === "ja" ? "：" : " "}
+        <a class="text-link" href={`/${lang}/products/${packagePath.slug}/`}>{packagePath.product}</a>
+      </p>
+      <div class="grid two">
+        {p.plugin.features.map((feature) => (
+          <div>
+            <h3>{feature.title}</h3>
+            <p>{feature.description}</p>
+          </div>
+        ))}
+      </div>
+      <figure>
+        <img src="/images/products/omegat-deepl-settings.png" alt={p.plugin.screenshotAlt} width="564" height="303" loading="lazy" />
+        <figcaption>{p.plugin.screenshotCaption}</figcaption>
+      </figure>
+      <div class="grid two">
+        <div>
+          <h2>{p.plugin.requirementsTitle}</h2>
+          <ul>{p.plugin.requirements.map((item) => <li>{item}</li>)}</ul>
+        </div>
+        <div>
+          <h2>{p.plugin.installTitle}</h2>
+          <ol>{p.plugin.install.map((step) => <li>{step}</li>)}</ol>
+        </div>
+      </div>
+      <p><a class="text-link" href={p.plugin.detailsUrl}>{p.plugin.detailsLabel}</a></p>
+
+    <ProductHelp lang={lang} page="plugin" />
+    <p class="note">{p.hero.trust}</p>
+</ProductsLayout>

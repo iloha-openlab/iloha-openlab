@@ -1,0 +1,48 @@
+---
+import ProductsLayout from "./ProductsLayout.astro";
+import { getDictionary } from "../../i18n";
+import { common } from "../../i18n/common";
+
+interface Props {
+  lang: "en" | "ja";
+}
+
+const { lang } = Astro.props;
+const t = getDictionary(lang);
+const p = t.products.omegat;
+const services = t.products.categories.filter((category) => category.id !== "omegat");
+---
+
+<ProductsLayout lang={lang} page="services">
+      <h1>{p.servicesPageTitle}</h1>
+      <p class="lead">{p.servicesLead}</p>
+      {services.map((category) => (
+        <div class="service" id={category.id}>
+          <h2>{category.name}</h2>
+          <p>{category.description}</p>
+          {category.activitiesLink && (
+            <p><a class="text-link" href={`/${lang}/activities/`}>{category.activitiesLink}</a></p>
+          )}
+          {category.items.map((item) => (
+            <div class="card">
+              <h3>{item.name}</h3>
+              <p>{item.description}</p>
+              <ul>
+                {item.variations.map((variation) => (
+                  <li><strong>{variation.name}:</strong> {variation.description}</li>
+                ))}
+              </ul>
+              {item.pricing.map((price) => (
+                <p><strong>{price.name}: {price.price}</strong><br />{price.description}</p>
+              ))}
+            </div>
+          ))}
+        </div>
+      ))}
+      <section>
+        <p>
+          {p.servicesContact}{" "}
+          <a class="text-link" href={`mailto:${common.contact}`}>{p.support.mailLabel}</a>
+        </p>
+      </section>
+</ProductsLayout>
